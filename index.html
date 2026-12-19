@@ -494,7 +494,7 @@ footer .draft{display:inline-block;background:#fff3d6;color:#8a5a00;padding:2px 
 
 <script>
 // ===== Config (fill in when going live) =====
-var FORM_URL = "";               // Google Apps Script web app URL (appends rows to the supporter sheet)
+var FORM_URL = "https://script.google.com/macros/s/AKfycbw898yu8U1Rob3myxeUaHYG9GxJxu9K6jxayWvC7gTXNtISRX1LqnAOmFAM39s42_1m/exec";               // Google Apps Script web app URL (appends rows to the supporter sheet)
 var SCHEDULE_SHEET_ID = "";      // public schedule sheet (tab: 街頭演説日程)
 (function(){
   function parseCSV(s){var r=[],row=[],c="",q=false,i,ch;for(i=0;i<s.length;i++){ch=s[i];if(q){if(ch=='"'){if(s[i+1]=='"'){c+='"';i++}else q=false}else c+=ch}else if(ch=='"')q=true;else if(ch==','){row.push(c);c=""}else if(ch=="\n"){row.push(c);r.push(row);row=[];c=""}else if(ch!="\r")c+=ch}row.push(c);r.push(row);return r}
