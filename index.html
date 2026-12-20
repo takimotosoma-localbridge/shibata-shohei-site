@@ -505,6 +505,13 @@ dl.t .ph2{display:inline-block}
   .catch h1{font-size:clamp(34px,min(5.4vw,8.5vh),80px)}
   .hero .cta{right:calc(var(--side) + clamp(16px,5vw,80px))!important;z-index:6}
 }
+/* PC：大きな画面でも写真がメニューのすぐ下から始まるようにする（高さの上限を外し、内容の最大幅を1800pxに） */
+@media(min-width:761px){
+  .hero{--side:max(0px,calc((100vw - 1800px) / 2));--nm:clamp(52px,min(9.6vw,13vh),150px)}
+  .hero .ph{height:calc(100% - 56px)!important;max-width:58%}
+  .catch h1{font-size:clamp(34px,min(5.4vw,8.5vh),84px)}
+}
+@media(min-width:761px) and (max-width:900px){.badge{max-width:calc(100% - 490px)!important}}
 
 </style>
 </head>
@@ -515,7 +522,7 @@ dl.t .ph2{display:inline-block}
   <a class="hide" href="#about">経歴</a>
   <a class="hide" href="#omoi">想い</a>
   <a href="#policy">政策</a>
-  <a class="hide" href="#schedule">日程</a>
+  <a class="hide" href="#schedule">活動日程</a>
   <a href="#support">応援する</a>
 </nav>
 
