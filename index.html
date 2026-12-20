@@ -451,6 +451,19 @@ dl.t .nw2{display:inline-block}
 @media(max-width:380px){.hero{min-height:max(100svh,800px)}.hero .ph{background-position:4% 4%}.badge,.badge[class]{font-size:12px!important}}
 @media(max-width:340px){.hero{min-height:max(100svh,730px)}.name-v .jp{font-size:min(18vw,82px)!important}.badge,.badge[class]{left:calc(12px + 18vw + 23px)!important;font-size:11px!important}}
 @media(min-width:400px) and (max-width:760px){.hero{min-height:max(100svh,880px)}}
+/* スマホ：肩書きは右端の縦書き（白い帯）に戻す。写真は中央寄りに */
+@media(max-width:760px){
+  .badge,.badge[class]{left:auto!important;right:8px!important;top:92px!important;background:rgba(255,255,255,.9)!important;padding:10px 6px!important;box-shadow:0 2px 10px rgba(0,0,0,.06)!important;border-top:3px solid var(--g1)!important;font-size:12.5px!important}
+  .badge::before{display:none}
+  .hero .ph{background-position:30% 4%}
+}
+@media(max-width:380px){.badge,.badge[class]{font-size:12px!important}.hero .ph{background-position:30% 4%}}
+@media(max-width:340px){.badge,.badge[class]{font-size:11px!important;right:6px!important;left:auto!important}}
+/* スマホ：メニューを左上へ（写真の頭にかからないように） */
+@media(max-width:760px){.pill{left:10px;right:auto;top:10px}}
+@media(max-width:760px){.hero .ph{top:44px}}
+@media(max-width:350px){dl.t dd{font-size:14px}}
+dl.t .ph2{display:inline-block}
 
 </style>
 </head>
@@ -519,10 +532,10 @@ dl.t .nw2{display:inline-block}
             <dt>お住まい</dt><dd>静岡市駿河区登呂在住</dd>
             <dt>所属</dt><dd><span class="nw2">国民民主党 県政政策委員</span><br><span class="nw2">（静岡市駿河区担当）</span></dd>
             <dt>学歴</dt><dd>法政大学 人間環境学部 卒業</dd>
-            <dt>2013年</dt><dd>静岡第一テレビ入社。<wbr>アナウンサーと<wbr>して、<wbr>ニュース・スポーツ実況等を<wbr>担当</dd>
+            <dt>2013年〜</dt><dd><span class="nw2"><span class="ph2">静岡第一テレビ入社。</span><span class="ph2">アナウンサーと<wbr>して、</span></span><br><span class="nw2">ニュース・スポーツ実況等を<wbr>担当</span></dd>
             <dt>2018年〜</dt><dd>フリーアナウンサーと<wbr>して<wbr>活動。<wbr>スポーツ実況、<wbr>eスポーツ実況、<wbr>イベントMC、<wbr>ナレーション等を<wbr>担当</dd>
             <dt>2025年</dt><dd>国民民主党で<wbr>政治活動を<wbr>スタート</dd>
-            <dt>2026年2月</dt><dd>衆議院議員選挙 静岡1区に<wbr>挑戦。<wbr>61,490票を<wbr>獲得</dd>
+            <dt>2026年2月</dt><dd><span class="nw2">衆議院議員選挙 静岡1区に<wbr>挑戦。</span><br><span class="nw2">61,490票を<wbr>獲得</span></dd>
           </dl>
           <div class="tags"><span>スポーツ実況</span><span>eスポーツ実況</span><span>イベントMC</span><span>ナレーション</span></div>
         </div>
