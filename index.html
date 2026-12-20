@@ -492,6 +492,19 @@ dl.t .ph2{display:inline-block}
   footer{padding-bottom:104px}
 }
 @media(max-width:340px){.sns-tab a[class] .lb{font-size:9.5px;letter-spacing:0}}
+/* PC：内容は最大1600px幅に収め、写真は頭から胸元まで見える縦長の枠で右に置く */
+@media(min-width:761px){
+  .hero{--side:max(0px,calc((100vw - 1600px) / 2));--nm:clamp(52px,min(9.6vw,13vh),124px)}
+  .name-v .jp{font-size:var(--nm)}
+  .hero .ph{left:auto!important;right:calc(var(--side) + 3%)!important;top:auto!important;bottom:0!important;width:auto!important;height:min(calc(100% - 56px),1120px)!important;aspect-ratio:1238/1271;max-width:62%;background-size:cover!important;background-position:center top!important;z-index:2;mix-blend-mode:multiply;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 22%),linear-gradient(180deg,#000 86%,transparent 100%);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,transparent 0,#000 22%),linear-gradient(180deg,#000 86%,transparent 100%);mask-composite:intersect}
+  .name-v{left:calc(var(--side) + 48px)!important;z-index:5}
+  .badge{left:calc(var(--side) + 48px)!important;z-index:6}
+  .catch{left:calc(var(--side) + 48px + var(--nm) + 48px)!important;z-index:5}
+  .catch h1{font-size:clamp(34px,min(5.4vw,8.5vh),80px)}
+  .hero .cta{right:calc(var(--side) + clamp(16px,5vw,80px))!important;z-index:6}
+}
 
 </style>
 </head>
