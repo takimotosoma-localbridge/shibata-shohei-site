@@ -418,6 +418,15 @@ p,dd,li,.lead,figcaption{text-wrap:pretty}
 dl.t .nw2{display:inline-block}
 @media(max-width:760px){.sns-tab .yt{padding:13px 0;font-size:12px;min-height:44px}.sns-tab a{flex:1 1 0;min-width:0}}
 @media(max-width:340px){.sns-tab a[class]{letter-spacing:0;font-size:11.5px}}
+/* スマホ：画面の高さが低くても名前とキャッチが重ならないようにする／サブコピーの箱を文字幅に合わせる */
+@media(max-width:760px){
+  .hero{min-height:max(100svh,790px)}
+  .name-v .jp{font-size:54px!important}
+  .catch .sub{display:block;width:max-content;max-width:100%;padding:8px 12px;line-height:1.55;font-size:15px}
+  .catch .sub .ph2:first-child{display:block;font-size:17px;font-weight:900;margin-bottom:2px}
+}
+@media(max-width:380px){.hero{min-height:max(100svh,720px)}.name-v .jp{font-size:50px!important}}
+@media(max-width:340px){.hero{min-height:max(100svh,690px)}.name-v .jp{font-size:42px!important}.catch .sub{font-size:14px;padding:8px 10px}.catch .sub .ph2:first-child{font-size:16px}}
 
 </style>
 </head>
