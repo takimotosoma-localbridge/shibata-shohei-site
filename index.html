@@ -466,6 +466,32 @@ dl.t .nw2{display:inline-block}
 dl.t .ph2{display:inline-block}
 /* スマホ：メニューは右上に戻す（写真は下げてあるので頭にかからない） */
 @media(max-width:760px){.pill{left:auto;right:10px;top:10px}}
+/* SNSバー：アイコン＋各サービスの色 */
+.sns-tab a[class]{display:flex;align-items:center;justify-content:center;gap:6px;color:#fff;font-weight:700;text-decoration:none;transition:filter .15s,transform .15s}
+.sns-tab a[class]:hover{filter:brightness(1.12)}
+.sns-tab .ic{width:18px;height:18px;flex:0 0 auto}
+.sns-tab a.x{background:#111}
+.sns-tab a.ig{background:linear-gradient(135deg,#7232bd 0%,#c13584 55%,#d63b52 100%)}
+.sns-tab a.tt{background:#161823}
+.sns-tab a.tt .ic{filter:drop-shadow(-1.5px -1px 0 #25f4ee) drop-shadow(1.5px 1px 0 #fe2c55)}
+.sns-tab a.yt{background:#cc0000;--btn:#cc0000}
+.sns-tab a.ln{background:#007c34}
+.sns-tab a + a{border-top:1px solid rgba(255,255,255,.18)}
+/* PC：右端の縦タブ。アイコンを上、文字を縦書きで */
+@media(min-width:761px){
+  .sns-tab a[class]{flex-direction:column;writing-mode:horizontal-tb;padding:10px 8px;gap:6px;min-height:0}
+  .sns-tab a[class] .lb{writing-mode:vertical-rl;font-size:11px;letter-spacing:.08em}
+}
+/* スマホ：画面下のバー。アイコンを上、文字を下に */
+@media(max-width:760px){
+  .sns-tab{box-shadow:0 -4px 14px rgba(0,0,0,.15)}
+  .sns-tab a[class]{flex:1 1 0;min-width:0;flex-direction:column;gap:3px;padding:7px 0 8px;min-height:54px}
+  .sns-tab a[class] .lb{font-size:10.5px;letter-spacing:.02em;line-height:1}
+  .sns-tab .ic{width:20px;height:20px}
+  .sns-tab a + a{border-top:0;border-left:1px solid rgba(255,255,255,.18)}
+  footer{padding-bottom:104px}
+}
+@media(max-width:340px){.sns-tab a[class] .lb{font-size:9.5px;letter-spacing:0}}
 
 </style>
 </head>
@@ -481,11 +507,11 @@ dl.t .ph2{display:inline-block}
 </nav>
 
 <div class="sns-tab" aria-label="SNS">
-  <a class="x" href="https://x.com/shibata_shohei" target="_blank" rel="noopener">X</a>
-  <a class="ig" href="https://www.instagram.com/s.shibata_shizuoka" target="_blank" rel="noopener">Instagram</a>
-  <a class="tt" href="https://www.tiktok.com/@shibata_shohei" target="_blank" rel="noopener">TikTok</a>
-  <a class="yt" href="https://www.youtube.com/@shibata_shohei" target="_blank" rel="noopener">YouTube</a>
-  <a class="ln" href="https://line.me/R/ti/p/@126vayxc?oat_content=url&amp;ts=10071648" target="_blank" rel="noopener">LINE</a>
+  <a class="x" href="https://x.com/shibata_shohei" target="_blank" rel="noopener" aria-label="X"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4l14 16M19 4L5 20" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="none"/></svg><span class="lb">X</span></a>
+  <a class="ig" href="https://www.instagram.com/s.shibata_shizuoka" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg><span class="lb">Instagram</span></a>
+  <a class="tt" href="https://www.tiktok.com/@shibata_shohei" target="_blank" rel="noopener" aria-label="TikTok"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M14 3c.6 2.8 2.6 4.6 5.5 4.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg><span class="lb">TikTok</span></a>
+  <a class="yt" href="https://www.youtube.com/@shibata_shohei" target="_blank" rel="noopener" aria-label="YouTube"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="currentColor"/><path d="M10 9l5 3-5 3z" fill="var(--btn,#cc0000)"/></svg><span class="lb">YouTube</span></a>
+  <a class="ln" href="https://line.me/R/ti/p/@126vayxc?oat_content=url&amp;ts=10071648" target="_blank" rel="noopener" aria-label="LINE"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4C7 4 3 7.1 3 11c0 3.4 3 6.2 7.1 6.9l-.6 2.6c-.1.4.3.7.7.5 1.9-1.1 6.8-4 8.6-6.4.8-1 1.2-2.2 1.2-3.6 0-3.9-4-7-9-7z" fill="currentColor"/></svg><span class="lb">LINE</span></a>
 </div>
 
 <header class="hero" id="top">
